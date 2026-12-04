@@ -1,0 +1,105 @@
+    1  uname -a
+    2  sudo apt update
+    3  cat /etc/apt/sources.list
+    4  sudo apt install vim
+    5  cd ~
+    6  cd ~/Downloads
+    7  man ls
+    8  ls -l
+    9  dpkg -i tree*.deb
+   10  sudo dpkg -i tree*.deb
+   11  cd /
+   12  sudo -i
+   13  exit
+   14  echo "hi all"
+   15  echo "$PWD hi all here!"
+   16  cd ~
+   17  touch hi.sh
+   18  echo $PATH
+   19  vi hi.sh
+   20  ./hi.sh
+   21  chmod a+x hi.sh
+   22  chmod 777 hi.sh
+   23  ./hi.sh
+   24  ./hi.sh Ukraine
+   25  rm -f scripts Documents/scripts
+   26  mkdir scripts
+   27  cp hi.sh scripts
+   28  ls -ld scripts
+   29  cp scripts Documents
+   30  cp -r scripts Documents
+   31  cd scripts
+   32  mv hi.sh
+   33  mv hi.sh ..
+   34  cd ..
+   35  rm scripts
+   36  rm -r scripts
+   37  cd /bin
+   38  ls -l
+   39  cd ../..
+   40  cd ~
+   41  tar -czvf scripts.tar.gz scripts
+   42  tar -cvf ~/scripts.tar -C ~/Documents scripts
+   43  cat /etc/os-release
+   44  cat /var/log/dpkg.log
+   45  tail -n 20/var/log/dpkg.log
+   46  tail -n 20 /var/log/dpkg.log
+   47  less /var/log/dpkg.log
+   48  cd /
+   49  find . -name "dhcp" 2> /dev/null
+   50  find . -name "*dhcp*" 2>/dev/null
+   51  find . -name "*dhcp*" 2>/dev/null | grep -i --color=auto dhcp
+   52  find . -name "*dhcp*" 2>/dev/null | grep -i --color=auto etc
+   53  cd ~
+   54  ping -c 5 google.com
+   55  ping -c 100 google.com > ping.log &
+   56  date >> date.log
+   57  vlc
+   58  sudo ping -c 100 google.com > ping1.log &
+   59  sudo
+   60  sudo su
+   61  exit
+   62  sudo ping -c 100 google.com > ping1.log &
+   63  ls -l
+   64  cd /bin
+   65  ls
+   66  echo $PATH
+   67  env
+   68  echo $USER
+   69  cd /etc/
+   70  ls
+   71  cd ..
+   72  cd /lib
+   73  ls
+   74  dmesg
+   75  sudo dmesg
+   76  ls /dev
+   77  sudo dmesg -C
+   78  dmesg
+   79  sudo dmesg
+   80  sudo dmesg | grep -i usb
+   81  df -h
+   82  cd /home
+   83  ls -l
+   84  lsmod
+   85  cd /proc
+   86  cat cpuinfo
+   87  echo 1 > /proc/sys/net/ipv4/ip_forward
+   88  sudo su
+   89  cd /home
+   90  ifconfig
+   91  ip a
+   92  cd ~
+   93  echo vika > 1.txt
+   94  sudo echo vika > 1.txt
+   95  exit
+   96  cd ~
+   97  echo vika > 1.txt
+   98  echo 1.txt
+   99  cat 1.txt
+  100  sudo echo vasya > 2.txt
+  101  cat 2.txt
+  102  diff 1.txt 2.txt
+  103  history
+  104  lspci
+  105  history > history.txt; echo "Honcharova Valeriia IO-43"; date
