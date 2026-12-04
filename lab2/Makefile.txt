@@ -1,0 +1,22 @@
+CC      ?= gcc
+CFLAGS  ?= -Wall -Wextra -O2
+AR      ?= ar
+
+LIB     := libcalc.a
+APP     := calculator
+
+all: $(APP)
+
+$(APP): main.o $(LIB)
+	$(CC) $(CFLAGS) -o $@ main.o -L. -lcalc
+
+$(LIB): calc.o
+	$(AR) rcs $@ $^
+
+%.o: %.c calc.h
+	$(CC) $(CFLAGS) -c $< -o $@
+
+clean:
+	rm -f *.o $(LIB) $(APP)
+
+.PHONY: all clean
