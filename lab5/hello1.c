@@ -7,7 +7,7 @@
 #include <linux/ktime.h>
 #include "hello1.h"
 
-MODULE_AUTHOR("Valeriia Honcharova <honcharova@kpi.ua>");
+MODULE_AUTHOR("Valeriia Honcharova <honcharova.valeriia_io43@edu.kpi.ua>");
 MODULE_DESCRIPTION("Hello1 module: list management and print_hello export");
 MODULE_LICENSE("Dual BSD/GPL");
 
