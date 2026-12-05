@@ -6,7 +6,7 @@
 #include <linux/errno.h>
 #include "hello1.h"
 
-MODULE_AUTHOR("Valeriia Honcharova <honcharova@kpi.ua>");
+MODULE_AUTHOR("Valeriia Honcharova <honcharova.valeriia_io43@edu.kpi.ua>");
 MODULE_DESCRIPTION("Hello2 module: parameter handling and calling print_hello");
 MODULE_LICENSE("Dual BSD/GPL");
 
